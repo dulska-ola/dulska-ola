@@ -1,11 +1,11 @@
 <h1 align="center">Hey, I'm Ola</h1>
-<div>
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="50%" />
-<p>
+
+<img align="left" src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="40%" />
+
 ## 📌 About Me
-- I am a second year data engineering student at Gdańsk University of Technology trying to work my way into the industry.</em></em>
-</p>
-</div>
+- I am a second year data engineering student at Gdańsk University of Technology trying to work my way into the industry.
+
+<br clear="left"/>
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dulska-ola"><img src="https://www.gitskins.com/api/section/stats?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's GitHub Stats" width="49%" /></a> -->
