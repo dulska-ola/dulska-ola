@@ -6,7 +6,7 @@
 - I am a second year data engineering student at Gdańsk University of Technology trying to work my way into the industry.
 
 <br clear="left"/>
-## 📊 GitHub Stats & Trophies
+
 <p align="center">
   <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dulska-ola"><img src="https://www.gitskins.com/api/section/stats?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's GitHub Stats" width="49%" /></a> -->
   <img src="https://streak-stats.demolab.com/?user=dulska-ola&theme=nightowl&hide_border=true&cache_seconds=86400" alt="dulska-ola's GitHub Streak"  />
@@ -14,10 +14,10 @@
 
 <!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=dulska-ola&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
+</p> 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=dulska-ola&theme=github-dark&mode=dark" alt="Aleksandra Dulska's GitHub Trophies" />
-</p>
+</p> -->
 <p align="center">
   <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's Activity Graph" />
 </p>
