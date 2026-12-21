@@ -1,6 +1,6 @@
 <h1 align="center">Hey, I'm Ola</h1>
 
-<img align="left" src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="40%" />
+<img align="left" right-margin=20 src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="40%" />
 
 ## 📌 About Me
 - I am a second year data engineering student at Gdańsk University of Technology trying to work my way into the industry.
