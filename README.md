@@ -1,32 +1,34 @@
 <h1 align="center">Hey, I'm Ola</h1>
 
-<table>
-  <tr>
-    <td width="45%">
-      <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-    </td>
-    <td valign="middle">
-      <p align="justify">
-        I am a second-year Data Engineering student at Gdańsk University of Technology, working my way into the tech industry. Currently focusing on databases, data analysis, and exploring UI/UX design on the side.fbrur3hrru43hf3riunhjbfruhgrhfbhieufhuev8urfchnqcurhquxunug3yhfurfhhfhhhhuhfuhfuqrgrcfy378muj398mnuifvb\sdfvbourgt783yt74938gthfnbherjbcjudfr7ygrfbhdjisu87wet6gfrvgtbnjvicdu87w6tefgrbthgjvuf87d6rwftgv3rbhtjgiu8f76det5rfrgbthgjuf8d76wte3gr4thgjif8de7w6te34grtjifvu8d76swtrfervgbnjkvfocd0saqkmwerfijv8u7c6tsgwveb4rntgjkboi9vf8udcy76tfwvgerbhgtjnbkovi9cd87s6wtf3egvrbnjgmkbfv
-      </p>
-    </td>
-  </tr>
-</table>
+<img align="left" width="42%" src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" />
+<img align="left" width= 24 height = 250 src= "[https://img.magnific.com/darmowe-psd/puste-przezroczyste-zdjecie-tla_191095-80808.jpg?semt=ais_hybrid&w=740&q=80](https://www.magnific.com/pl/darmowe-psd/przezroczyste-zdjecie-tla-puste-plotno-dla-kreatywnosci_408656174.htm#fromView=keyword&page=1&position=1&uuid=a2b8053a-94b6-4125-be65-266173dbd8c1&track=ais_hybrid&query=Pusty+transparent)" alt=""/>
 
+
+<br/>
+
+I am a second-year Data Engineering student at Gdańsk University of Technology, working my way into the tech industry.
+
+Currently focusing on databases, data analysis, and exploring UI/UX design on the side.
+
+<br clear="all" />
+<br clear="all"/>
+
+<br/>
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dulska-ola"><img src="https://www.gitskins.com/api/section/stats?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's GitHub Stats" width="49%" /></a> -->
-<img src="https://streak-stats.demolab.com/?user=dulska-ola&hide_border=true&background=00000000&ring=E05A47&fire=E05A47&currStreakNum=F0F6FC&sideNums=58A6FF&currStreakLabel=E05A47&sideLabels=8B949E&dates=8B949E&stroke=30363D&cache_seconds=86400" alt="dulska-ola's GitHub Streak" />
-</p>
+<img align="left" src="https://www.gitskins.com/api/section/heatmap?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's Activity Graph"  width=60%/>
 
+<div align="right">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dulska-ola"><img src="https://www.gitskins.com/api/section/stats?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's GitHub Stats" width="49%" /></a> -->
+<img src="https://streak-stats.demolab.com/?user=dulska-ola&hide_border=true&background=00000000&ring=E05A47&fire=E05A47&currStreakNum=F0F6FC&sideNums=58A6FF&currStreakLabel=E05A47&sideLabels=8B949E&dates=8B949E&stroke=30363D&cache_seconds=86400" alt="dulska-ola's GitHub Streak" width = 35% />
+</div>
+</p>
 <!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=dulska-ola&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=dulska-ola&theme=github-dark&mode=dark" alt="Aleksandra Dulska's GitHub Trophies" />
 </p> -->
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dulska-ola&bg_color=0d1117&color=8b949e&line=58a6ff&point=e05a47&area=true&area_color=58a6ff&hide_border=true" alt="dulska-ola's Activity Graph" />
-</p>
+
 
 ## 🛠️ Languages & Tools
 
