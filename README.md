@@ -1,14 +1,12 @@
 <h1 align="center">Hey, I'm Ola</h1>
 
 <img align="left" width="42%" src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" />
-<img align="left" width= 24 height = 250 src= "[https://img.magnific.com/darmowe-psd/puste-przezroczyste-zdjecie-tla_191095-80808.jpg?semt=ais_hybrid&w=740&q=80](https://www.magnific.com/pl/darmowe-psd/przezroczyste-zdjecie-tla-puste-plotno-dla-kreatywnosci_408656174.htm#fromView=keyword&page=1&position=1&uuid=a2b8053a-94b6-4125-be65-266173dbd8c1&track=ais_hybrid&query=Pusty+transparent)" alt=""/>
+<img align="left" width= 24 height = 240 src= "./spacer.svg" alt=""/>
 
 
 <br/>
 
-I am a second-year Data Engineering student at Gdańsk University of Technology, working my way into the tech industry.
-
-Currently focusing on databases, data analysis, and exploring UI/UX design on the side.
+I am a second-year Data Engineering student at Gdańsk University of Technology, working my way into the tech industry. Currently focusing on databases, data analysis, and exploring UI/UX design on the side. What you can currently see in my repositories is a mix of my personal projects (just w few unfortunatelly, I've done them during educational programs) and my academic projects. You can see my whole journey here, starting from me not knowing how to create my first repo on Github, to me now trying to gain some real life experience and create a nice portfolio.
 
 <br clear="all" />
 <br clear="all"/>
