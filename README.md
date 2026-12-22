@@ -1,15 +1,21 @@
 <h1 align="center">Hey, I'm Ola</h1>
 
-<img align="left" right-margin=20 src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="40%" />
-
-## 📌 About Me
-- I am a second year data engineering student at Gdańsk University of Technology trying to work my way into the industry.
-
-<br clear="left"/>
+<table>
+  <tr>
+    <td width="45%">
+      <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+    </td>
+    <td valign="middle">
+      <p align="justify">
+        I am a second-year Data Engineering student at Gdańsk University of Technology, working my way into the tech industry. Currently focusing on databases, data analysis, and exploring UI/UX design on the side.
+      </p>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dulska-ola"><img src="https://www.gitskins.com/api/section/stats?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=dulska-ola&theme=nightowl&hide_border=true&cache_seconds=86400" alt="dulska-ola's GitHub Streak"  />
+<img src="https://streak-stats.demolab.com/?user=dulska-ola&hide_border=true&background=00000000&ring=E05A47&fire=E05A47&currStreakNum=F0F6FC&sideNums=58A6FF&currStreakLabel=E05A47&sideLabels=8B949E&dates=8B949E&stroke=30363D&cache_seconds=86400" alt="dulska-ola's GitHub Streak" />
 </p>
 
 <!-- <p align="center">
@@ -19,7 +25,7 @@
   <img src="https://www.gitskins.com/api/section/stats?username=dulska-ola&theme=github-dark&mode=dark" alt="Aleksandra Dulska's GitHub Trophies" />
 </p> -->
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dulska-ola&bg_color=0d1117&color=8b949e&line=58a6ff&point=e05a47&area=true&area_color=58a6ff&hide_border=true" alt="dulska-ola's Activity Graph" />
 </p>
 
 ## 🛠️ Languages & Tools
