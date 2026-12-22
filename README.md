@@ -7,7 +7,7 @@
     </td>
     <td valign="middle">
       <p align="justify">
-        I am a second-year Data Engineering student at Gdańsk University of Technology, working my way into the tech industry. Currently focusing on databases, data analysis, and exploring UI/UX design on the side.
+        I am a second-year Data Engineering student at Gdańsk University of Technology, working my way into the tech industry. Currently focusing on databases, data analysis, and exploring UI/UX design on the side.fbrur3hrru43hf3riunhjbfruhgrhfbhieufhuev8urfchnqcurhquxunug3yhfurfhhfhhhhuhfuhfuqrgrcfy378muj398mnuifvb\sdfvbourgt783yt74938gthfnbherjbcjudfr7ygrfbhdjisu87wet6gfrvgtbnjvicdu87w6tefgrbthgjvuf87d6rwftgv3rbhtjgiu8f76det5rfrgbthgjuf8d76wte3gr4thgjif8de7w6te34grtjifvu8d76swtrfervgbnjkvfocd0saqkmwerfijv8u7c6tsgwveb4rntgjkboi9vf8udcy76tfwvgerbhgtjnbkovi9cd87s6wtf3egvrbnjgmkbfv
       </p>
     </td>
   </tr>
