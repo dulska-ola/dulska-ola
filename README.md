@@ -13,8 +13,6 @@ I am a second-year Data Engineering student at Gdańsk University of Technology,
 
 <br/>
 <p align="center">
-<img align="left" src="https://www.gitskins.com/api/section/heatmap?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's Activity Graph"  width=60%/>
-
 <div align="right">
   <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dulska-ola"><img src="https://www.gitskins.com/api/section/stats?username=dulska-ola&theme=github-dark&mode=dark" alt="dulska-ola's GitHub Stats" width="49%" /></a> -->
 <img src="https://streak-stats.demolab.com/?user=dulska-ola&hide_border=true&background=00000000&ring=E05A47&fire=E05A47&currStreakNum=F0F6FC&sideNums=58A6FF&currStreakLabel=E05A47&sideLabels=8B949E&dates=8B949E&stroke=30363D&cache_seconds=86400" alt="dulska-ola's GitHub Streak" width = 35% />
